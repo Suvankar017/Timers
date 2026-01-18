@@ -1,0 +1,12 @@
+{
+  "name": "com.suvankar.timers",
+  "version": "1.0.0",
+  "displayName": "Timers",
+  "description": "A lightweight timer system with countdown, interval, frequency, and stopwatch timers.",
+  "unity": "2022.1",
+  "author": {
+    "name": "Suvankar Biswas",
+    "email": "yougeneral017@gmail.com",
+    "url": "https://www.youtube.com/@suvankarbiswas2922"
+  }
+}

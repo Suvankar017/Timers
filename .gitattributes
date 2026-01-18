@@ -2,12 +2,12 @@
 * text=auto
 
 # Force LF for Unity + code files (prevents CRLF/LF warnings)
-*.cs     text eol=lf
+*.cs     text eol=crlf
 *.meta   text eol=lf
 *.asmdef text eol=lf
 *.asmref text eol=lf
-*.json   text eol=lf
-*.md     text eol=lf
+*.json   text eol=crlf
+*.md     text eol=crlf
 *.txt    text eol=lf
 *.shader text eol=lf
 *.cginc  text eol=lf
