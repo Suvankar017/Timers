@@ -7,3 +7,5 @@ A lightweight Unity timer package.
 - Interval Timer
 - Frequency Timer
 - Stopwatch Timer
+
+## Usage
